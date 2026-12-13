@@ -349,7 +349,6 @@ const tasks=[["Revisar PR","Review PR"],["Estudar Flutter","Study Flutter"],["Es
 const R=70,C=2*Math.PI*R;
 td.innerHTML=`<circle cx="130" cy="150" r="${R}" fill="none" stroke="#01476f" stroke-width="14"/>
 <circle id="ring" cx="130" cy="150" r="${R}" fill="none" stroke="#88CDF6" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="0" transform="rotate(-90 130 150)"/>
-<path d="M118 92 q12 -14 24 0" fill="none" stroke="#BCE5FF" stroke-width="4" stroke-linecap="round"/>
 <text id="clock" x="130" y="160" fill="#ffffff" font-family="Space Grotesk" font-weight="700" font-size="30" text-anchor="middle">25:00</text>
 <text x="130" y="186" fill="#BCE5FF" font-family="Inter" font-size="12" text-anchor="middle">pomodoro</text>`+
 tasks.map((k,i)=>`<g transform="translate(250 ${62+i*50})"><rect width="200" height="38" rx="9" fill="#01476f" stroke="#2C82B5"/><rect class="bx" x="12" y="11" width="16" height="16" rx="4" fill="none" stroke="#88CDF6" stroke-width="2"/><path class="ck" d="M15 19 l4 4 l7 -9" fill="none" stroke="#01324f" stroke-width="2.6" stroke-linecap="round" opacity="0"/><text class="tk" x="40" y="24" fill="#ffffff" font-family="Inter" font-size="13">${k[0]}</text></g>`).join("");
